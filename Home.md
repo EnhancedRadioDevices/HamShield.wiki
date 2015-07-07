@@ -8,6 +8,8 @@ Overview of the HamShield Design
 
 [[HamShield Library Reference | HamShield-Library-Reference]]
 
+[[HamShield Serial Mode | HamShield-Serial-Mode]]
+
 [[HamShield Quick Start Guide | HamShield-Quick-Start-Guide]]
 
 [[HamShield Best Practices Guide | HamShield-Best-Practices-Guide]]
