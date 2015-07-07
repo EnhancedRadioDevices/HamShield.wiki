@@ -14,4 +14,4 @@ Overview of the HamShield Design
 
 [[ HamShield: Advanced Hacks and Tricks | HamShield-Advanced-Hacks-and-Tricks]]
 
-Getting your Amateur Radio License
+[[ Getting your Amateur Radio License | Getting-your-ham-license]]
