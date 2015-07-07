@@ -4,7 +4,7 @@ What is HamShield?
 
 Overview of the HamShield Design
 
-HamShield Specifications
+[[HamShield Specifications | HamShield-Specifications]]
 
 HamShield Library Reference
 
