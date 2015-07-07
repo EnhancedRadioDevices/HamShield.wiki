@@ -6,7 +6,6 @@ Commands are not echoed to the sender. Only status responses are provided back o
 
 HamShield Serial Interface Commands
 
-`
 <table border=1>
 <tr>
  <td>Mode</td>
@@ -15,7 +14,7 @@ HamShield Serial Interface Commands
 </tr>
 <tr><td>Transmit</td><td>[Spacebar]</td><td>Space must be received at least every 500 milliseconds</td></tr>
 </table>
-`
+
 
 Mode           ASCII       Description                                                                                                                                  Implemented
 -------------- ----------- -------------------------------------------------------------------------------------------------------------------------------------------- -----------------
