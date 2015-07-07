@@ -6,12 +6,12 @@ Overview of the HamShield Design
 
 [[HamShield Specifications | HamShield-Specifications]]
 
-HamShield Library Reference
+[[HamShield Library Reference | HamShield-Library-Reference]]
 
-HamShield Quick Start Guide
+[[HamShield Quick Start Guide | HamShield-Quick-Start-Guide]]
 
-HamShield Best Practices Guide
+[[HamShield Best Practices Guide | HamShield-Best-Practices-Guide]]
 
-HamShield: Advanced Hacks and Tricks
+[[ HamShield: Advanced Hacks and Tricks | HamShield-Advanced-Hacks-and-Tricks]]
 
 Getting your Amateur Radio License
