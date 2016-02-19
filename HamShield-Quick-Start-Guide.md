@@ -1,5 +1,10 @@
 The HamShield library has many powerful functions to get you started. 
 
+#### Assembling a new HamShield
+
+See the assembly instructions here:
+https://www.youtube.com/watch?v=93vexYQ2Ub0
+
 #### Getting Started
 
 To get started, you will need to include the libraries and create a radio. You can call it what you wish. In our examples, we call it just 'radio'.
