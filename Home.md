@@ -16,4 +16,6 @@ Overview of the HamShield Design
 
 [[ HamShield: Advanced Hacks and Tricks | HamShield-Advanced-Hacks-and-Tricks]]
 
+[[ The Computer-Audio Adapter | HamShield-Computer-Audio-adapter ]]
+
 [[ Getting your Amateur Radio License | Getting-your-ham-license]]
