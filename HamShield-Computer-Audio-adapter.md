@@ -7,10 +7,8 @@ Assembly of the adapter requires access to a soldering iron. Populate the compon
 - R1 = 1.2 kOhms (brown, red, red, gold)
 - R2 = 10 kOhms (brown, black, orange, gold)
 - R3 = 1.2 kOhms (brown, red, red, gold)
-
 - C1 = 0.01 uFarads
 - C2 = 0.01 uFarads
-
 - JP1 = four pin male header
 - J1 = TRRS jack
 
