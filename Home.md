@@ -19,3 +19,5 @@ Overview of the HamShield Design
 [[ The Computer-Audio Adapter | HamShield-Computer-Audio-adapter ]]
 
 [[ Getting your Amateur Radio License | Getting-your-ham-license]]
+
+[[ A special thanks to our KickStarter supporters | special-thanks]]
