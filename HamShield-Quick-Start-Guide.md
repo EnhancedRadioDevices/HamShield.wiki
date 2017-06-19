@@ -5,6 +5,9 @@ The HamShield library has many powerful functions to get you started.
 See the assembly instructions here:
 https://www.youtube.com/watch?v=93vexYQ2Ub0
 
+HamShield09 used pins pinout:
+![HamShield09 Pinout](http://support.hamshield.com/uploads/default/original/1X/f29fd7cb2e5ec92bc204f91f117d5c66814b6657.jpg)
+
 #### Getting Started
 
 To get started, you will need to include the libraries and create a radio. You can call it what you wish. In our examples, we call it just 'radio'.
